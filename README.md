@@ -133,3 +133,7 @@ git push -u origin main
 ```
 
 Both `.env` and `data/` are gitignored — your API keys and your meeting transcripts stay on your machine.
+
+---
+
+[Commit history](https://github.com/YUStulinu/MeetScribe/commits/main/) · [Contributors](https://github.com/YUStulinu/MeetScribe/graphs/contributors)
